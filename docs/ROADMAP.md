@@ -1,7 +1,5 @@
 # Roadmap
 
-[ English | [Русский](ROADMAP.ru.md) ]
-
 This is where development stands today. Nothing here is a promise of a delivery date.
 
 ## Done and tested
@@ -31,4 +29,4 @@ This is where development stands today. Nothing here is a promise of a delivery 
 
 A website, registration and billing will come later. For now GitHub is the project's public home.
 
-[Suggest a feature](https://github.com/pilotarbuza/anemosworks/issues/new/choose)
+[Suggest a feature](https://github.com/Anemos-Aircraft/anemosworks/issues/new/choose)

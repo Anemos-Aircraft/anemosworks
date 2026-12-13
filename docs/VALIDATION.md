@@ -1,7 +1,5 @@
 # Validation
 
-[ English | [Русский](VALIDATION.ru.md) ]
-
 State as of 29 October 2026, engine version 1.3.0. The results cover the CAD engine and the MCP integration. The desktop installer has not been released.
 
 | Check | Result |

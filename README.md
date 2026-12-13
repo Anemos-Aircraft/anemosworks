@@ -3,11 +3,10 @@
 </p>
 
 <p align="center">
-  [ English | <a href="README.ru.md">Русский</a> ] ·
   <a href="docs/DOWNLOADS.md">Downloads</a> ·
   <a href="docs/ROADMAP.md">Roadmap</a> ·
   <a href="docs/VALIDATION.md">Validation</a> ·
-  <a href="https://github.com/pilotarbuza/anemosworks/issues">Issues</a>
+  <a href="https://github.com/Anemos-Aircraft/anemosworks/issues">Issues</a>
 </p>
 
 AnemosWorks automates SOLIDWORKS and Autodesk Fusion. An MCP server gives an AI client tools for sketches, features, assemblies, drawings and geometry checks. A desktop app built on the same engine is in progress.
@@ -36,9 +35,9 @@ Fusion covers 109 of the 128 shared CAD operations. Drawings, FEA studies and an
 
 ## Releases
 
-Signed Windows installers will go out through [GitHub Releases](https://github.com/pilotarbuza/anemosworks/releases). Current state: [docs/DOWNLOADS.md](docs/DOWNLOADS.md).
+Signed Windows installers will go out through [GitHub Releases](https://github.com/Anemos-Aircraft/anemosworks/releases). Current state: [docs/DOWNLOADS.md](docs/DOWNLOADS.md).
 
 ## Author
 
-Maksim Akhmadulin, [pilotarbuza.com](https://pilotarbuza.com)  
-Bugs and ideas go to [GitHub Issues](https://github.com/pilotarbuza/anemosworks/issues).
+**Anemos Aircraft** ([anemosaircraft.com](https://anemosaircraft.com)) — Maksim Akhmadulin ([pilotarbuza.com](https://pilotarbuza.com))  
+Bugs and ideas go to [GitHub Issues](https://github.com/Anemos-Aircraft/anemosworks/issues).
