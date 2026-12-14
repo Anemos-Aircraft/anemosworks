@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anemos-Aircraft/anemosworks/releases/latest">Download v2.0.0</a> ·
+  <a href="https://github.com/Anemos-Aircraft/anemosworks/releases/latest">Download v2.1.0</a> ·
   <a href="https://work.anemosaircraft.com/">Get License Key</a> ·
   <a href="docs/DOWNLOADS.md">Downloads</a> ·
   <a href="docs/ROADMAP.md">Roadmap</a> ·
@@ -15,7 +15,7 @@ AnemosWorks connects AI assistants directly to local engineering software over t
 
 ## Status
 
-**v2.0.0 (Windows x64)** is live on [GitHub Releases](https://github.com/Anemos-Aircraft/anemosworks/releases/tag/v2.0.0) as a native compiled installer/server binary with hardware-bound Ed25519 license activation via [work.anemosaircraft.com](https://work.anemosaircraft.com/).
+**v2.1.0 (Windows x64)** is live on [GitHub Releases](https://github.com/Anemos-Aircraft/anemosworks/releases/tag/v2.1.0) as a native compiled installer/server binary with 7-day Ed25519 hardware-bound leases, OTA auto-updates, and a lightweight Windows System Tray agent managed via [work.anemosaircraft.com](https://work.anemosaircraft.com/).
 
 This public repository holds documentation, validation reports, and compiled binary releases. Engine source code lives in a private repository.
 
@@ -32,11 +32,11 @@ This public repository holds documentation, validation reports, and compiled bin
 ## Releases & Activation
 
 1. Obtain a `0000-0000-0000-0000` license key at [work.anemosaircraft.com](https://work.anemosaircraft.com/).
-2. Download `AnemosWorks-MCP-v2.0.0-win64.exe` from [GitHub Releases](https://github.com/Anemos-Aircraft/anemosworks/releases/latest) (verify with `SHA256SUMS.txt`).
+2. Download `AnemosWorks-MCP-v2.1.0-win64.exe` from [GitHub Releases](https://github.com/Anemos-Aircraft/anemosworks/releases/latest) (verify with `SHA256SUMS.txt`).
 3. Run:
 
 ```powershell
-.\AnemosWorks-MCP-v2.0.0-win64.exe install --full-name "First Last" --license-key 0000-0000-0000-0000 --client "All AI"
+.\AnemosWorks-MCP-v2.1.0-win64.exe install --full-name "First Last" --license-key 0000-0000-0000-0000 --client "All AI"
 ```
 
 See [docs/DOWNLOADS.md](docs/DOWNLOADS.md) for checksums and profile options.
