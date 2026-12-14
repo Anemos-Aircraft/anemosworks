@@ -1,43 +1,47 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="AnemosWorks: CAD automation for SOLIDWORKS and Autodesk Fusion" width="100%">
+  <img src="assets/banner.svg" alt="AnemosWorks: AI CAD, ECAD &amp; ANSYS Automation" width="100%">
 </p>
 
 <p align="center">
+  <a href="https://github.com/Anemos-Aircraft/anemosworks/releases/latest">Download v2.0.0</a> ·
+  <a href="https://work.anemosaircraft.com/">Get License Key</a> ·
   <a href="docs/DOWNLOADS.md">Downloads</a> ·
   <a href="docs/ROADMAP.md">Roadmap</a> ·
   <a href="docs/VALIDATION.md">Validation</a> ·
   <a href="https://github.com/Anemos-Aircraft/anemosworks/issues">Issues</a>
 </p>
 
-AnemosWorks automates SOLIDWORKS and Autodesk Fusion. An MCP server gives an AI client tools for sketches, features, assemblies, drawings and geometry checks. A desktop app built on the same engine is in progress.
+AnemosWorks connects AI assistants directly to local engineering software over the Model Context Protocol (MCP): **SOLIDWORKS** (+ Visualize, CAM, Flow Simulation, Inspection, Plastics, PDM, Composer), **Autodesk Fusion**, **AutoCAD**, **KiCad**, **ANSYS**, and an offline **ISO / GOST engineering standards handbook**.
 
 ## Status
 
-The CAD engine and the MCP server work (v1.3.0). The desktop app and its installer are still in development.
+**v2.0.0 (Windows x64)** is live on [GitHub Releases](https://github.com/Anemos-Aircraft/anemosworks/releases/tag/v2.0.0) as a native compiled installer/server binary with hardware-bound Ed25519 license activation via [work.anemosaircraft.com](https://work.anemosaircraft.com/).
 
-This repository holds the public side of the project: documentation, validation reports and, later, release downloads. The engine itself lives in a private repository.
+This public repository holds documentation, validation reports, and compiled binary releases. Engine source code lives in a private repository.
 
 ## What it can do
 
-- Parametric parts: 2D and 3D sketches, constraints, dimensions, extrudes, revolves, sweeps, lofts, fillets, chamfers and patterns.
-- Assemblies: inserting components, standard mates and joints, fasteners, interference checks.
-- Inspection and export: mass properties, bounding boxes, rebuild checks, export to STEP, IGES, STL and Parasolid.
-- Sheet metal flanges and weldment profiles.
-- Feature reconstruction: supported prismatic and revolved bodies are turned back into an editable feature tree, and the result is compared against the original geometry.
-- 140 CAD tools over the standard Model Context Protocol.
+- **SOLIDWORKS & Visualize:** parametric 2D/3D sketches, features, assemblies, sheet metal, weldments, drawings (DXF/PDF/native), feature recognition/rebuild, photorealistic raytracing & 360° turntables via SOLIDWORKS Visualize & Boost, plus CAM, Flow Simulation, Inspection FAI reports, Plastics, PDM, and Composer.
+- **Autodesk Fusion:** 121 shared CAD operations plus `adsk.cam` CNC toolpaths and sheet-metal K-factor flat-pattern DXF generation.
+- **AutoCAD:** 2D/3D entities, LISP & command automation, ESKD/GOST title blocks & BOM, 2D sheet nesting (material utilization %), revision DXF diff overlay, ESKD audit, DXF/PDF vectorization, and sheet-set PDF publishing.
+- **KiCad ECAD:** offline `.kicad_pcb` / `.kicad_sch` parsing & creation, IPC-2221/2141 trace/impedance/clearance/via calculators, ERC/DRC, factory Gerber/Excellon/PnP/BOM/IPC-2581 packages, Altium/Eagle/PADS import, SPICE analysis, panelization, 3D PDF/STEP/DXF export, and automated bridges to CAD enclosures and ANSYS thermal/modal studies.
+- **ANSYS:** persistent Mechanical, Fluent, and MAPDL/DPF sessions; aero polars, 1-way/2-way FSI, CLT Tsai-Wu/Hashin/Puck composite layups & ACP, fatigue & drop-test, UAV longitudinal stability, mesh convergence, propeller MRF, closed-loop CAD optimization, FENSAP-ICE, TurboGrid, optiSLang, Motion, and HTML/PDF reports.
+- **Offline ISO / GOST Handbook:** deterministic ISO 286-1 / GOST 25347 fits, metric/BSP/Tr threads, rolling bearings, circlip/keyway/O-ring grooves, structural stock profiles, and 1D tolerance stack-up.
+- **All AI Clients & Scoped Profiles:** configures Claude Desktop, Claude Code, Antigravity, Gemini CLI, ChatGPT / Codex, Cursor, and VS Code with `--profile full|cad|autocad|ansys|kicad|standards`.
 
-Fusion covers 109 of the 128 shared CAD operations. Drawings, FEA studies and animations are limited by the Fusion platform for now; see [docs/VALIDATION.md](docs/VALIDATION.md).
+## Releases & Activation
 
-## Two ways to use it
+1. Obtain a `0000-0000-0000-0000` license key at [work.anemosaircraft.com](https://work.anemosaircraft.com/).
+2. Download `AnemosWorks-MCP-v2.0.0-win64.exe` from [GitHub Releases](https://github.com/Anemos-Aircraft/anemosworks/releases/latest) (verify with `SHA256SUMS.txt`).
+3. Run:
 
-1. As an MCP server, a local tool provider for Claude Desktop, Cursor and other MCP clients.
-2. As the AnemosWorks app (in progress): a desktop client with task history that finds running CAD sessions and binds tasks to the open document.
+```powershell
+.\AnemosWorks-MCP-v2.0.0-win64.exe install --full-name "First Last" --license-key 0000-0000-0000-0000 --client "All AI"
+```
 
-## Releases
-
-Signed Windows installers will go out through [GitHub Releases](https://github.com/Anemos-Aircraft/anemosworks/releases). Current state: [docs/DOWNLOADS.md](docs/DOWNLOADS.md).
+See [docs/DOWNLOADS.md](docs/DOWNLOADS.md) for checksums and profile options.
 
 ## Author
 
 **Anemos Aircraft** ([anemosaircraft.com](https://anemosaircraft.com)) — Maksim Akhmadulin ([pilotarbuza.com](https://pilotarbuza.com))  
-Bugs and ideas go to [GitHub Issues](https://github.com/Anemos-Aircraft/anemosworks/issues).
+Bugs and feature requests: [GitHub Issues](https://github.com/Anemos-Aircraft/anemosworks/issues).
