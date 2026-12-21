@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anemos-Aircraft/anemosworks/releases/latest">Download v2.2.0</a> ·
+  <a href="https://github.com/Anemos-Aircraft/anemosworks/releases/latest">Download v2.2.1</a> ·
   <a href="https://work.anemosaircraft.com/">Get License Key</a> ·
   <a href="docs/DOWNLOADS.md">Downloads</a> ·
   <a href="docs/ROADMAP.md">Roadmap</a> ·
@@ -15,7 +15,7 @@ AnemosWorks connects AI assistants directly to local engineering software over t
 
 ## Status
 
-**v2.2.0 (Windows x64)** is live on [GitHub Releases](https://github.com/Anemos-Aircraft/anemosworks/releases/tag/v2.2.0) as a native compiled RU/EN PySide6 GUI installer, Windows System Tray agent with built-in mini timer/pacing settings UI (plus standalone `settings` window), and 781-tool MCP server binary with 7-day Ed25519 hardware-bound leases, signed OTA auto-updates, and management via [work.anemosaircraft.com](https://work.anemosaircraft.com/).
+**v2.2.1 (Windows x64)** is live on [GitHub Releases](https://github.com/Anemos-Aircraft/anemosworks/releases/tag/v2.2.1) as a native compiled RU/EN PySide6 GUI installer, Windows System Tray agent with built-in mini timer/pacing settings UI (plus standalone `settings` window), and 781-tool MCP server binary with 7-day Ed25519 hardware-bound leases, signed OTA auto-updates, and management via [work.anemosaircraft.com](https://work.anemosaircraft.com/).
 
 This public repository holds documentation, validation reports, and compiled binary releases. Engine source code lives in a private repository.
 
@@ -34,17 +34,17 @@ This public repository holds documentation, validation reports, and compiled bin
 ## Releases & Activation
 
 1. Obtain a `0000-0000-0000-0000` license key (paired with your name or nickname) at [work.anemosaircraft.com](https://work.anemosaircraft.com/).
-2. Download `AnemosWorks-MCP-v2.2.0-win64.exe` from [GitHub Releases](https://github.com/Anemos-Aircraft/anemosworks/releases/latest) (verify with `SHA256SUMS.txt`).
+2. Download `AnemosWorks-MCP-v2.2.1-win64.exe` from [GitHub Releases](https://github.com/Anemos-Aircraft/anemosworks/releases/latest) (verify with `SHA256SUMS.txt`).
 3. Double-click the executable to launch the bilingual RU/EN dark GUI setup wizard, or run via CLI:
 
 ```powershell
-.\AnemosWorks-MCP-v2.2.0-win64.exe install --full-name "First Last" --license-key 0000-0000-0000-0000 --client "All AI"
+.\AnemosWorks-MCP-v2.2.1-win64.exe install --full-name "First Last" --license-key 0000-0000-0000-0000 --client "All AI"
 ```
 
 Open the standalone timer & build-pacing mini settings window:
 
 ```powershell
-.\AnemosWorks-MCP-v2.2.0-win64.exe settings
+.\AnemosWorks-MCP-v2.2.1-win64.exe settings
 ```
 
 See [docs/DOWNLOADS.md](docs/DOWNLOADS.md) for checksums and profile options.
